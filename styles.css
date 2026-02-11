@@ -1,0 +1,199 @@
+/* Additional custom styles */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Button hover effects */
+.btn-hover {
+    transition: all 0.3s ease;
+}
+
+.btn-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.15);
+}
+
+/* Card hover effect */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Gradient backgrounds */
+.gradient-primary {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.gradient-secondary {
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+}
+
+.gradient-accent {
+    background: linear-gradient(135deg, #ef4444, #f97316);
+}
+
+/* Animation classes */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in {
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* Pulse animation for important elements */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(59, 130, 246, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
+}
+
+/* Focus styles for accessibility */
+.focus-ring {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .print-hide {
+        display: none !important;
+    }
+    
+    .day-card {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: 0.5rem;
+    }
+    
+    .text-4xl {
+        font-size: 1.75rem;
+    }
+    
+    .text-2xl {
+        font-size: 1.5rem;
+    }
+    
+    .p-6 {
+        padding: 1rem;
+    }
+    
+    .time-slot {
+        padding: 0.75rem;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: #e2e8f0;
+    }
+    
+    .bg-white {
+        background-color: #1e293b;
+    }
+    
+    .text-gray-800 {
+        color: #e2e8f0;
+    }
+    
+    .text-gray-700 {
+        color: #cbd5e1;
+    }
+    
+    .text-gray-600 {
+        color: #94a3b8;
+    }
+    
+    .border-gray-200 {
+        border-color: #334155;
+    }
+    
+    .bg-blue-50 {
+        background-color: #1e3a8a;
+    }
+    
+    .bg-green-50 {
+        background-color: #064e3b;
+    }
+    
+    .bg-purple-50 {
+        background-color: #3b0764;
+    }
+    
+    .bg-indigo-50 {
+        background-color: #1a0a3d;
+    }
+    
+    .bg-yellow-50 {
+        background-color: #5d3b06;
+    }
+    
+    .bg-pink-50 {
+        background-color: #5a0d25;
+    }
+    
+    .bg-teal-50 {
+        background-color: #0a3d3d;
+    }
+    
+    .bg-gray-50 {
+        background-color: #1c222c;
+    }
+    
+    .bg-yellow-50.prayer-time {
+        background-color: #5d3b06;
+        border-color: #f59e0b;
+    }
+}
